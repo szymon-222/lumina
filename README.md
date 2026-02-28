@@ -1,16 +1,24 @@
-# React + Vite
+📸 Lumina Studio – Premium Photography Management System
+Lumina Studio to nowoczesna platforma typu "All-in-One" stworzona dla profesjonalnych fotografów, łącząca eleganckie portfolio z potężnym systemem zarządzania klientem (Client Portal) oraz panelem administratora.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Key Features
+Premium Visuals: Minimalistyczny design "Luxury Off-White" zbudowany na React i Tailwind CSS.
 
-Currently, two official plugins are available:
+Client Selection Portal: Prywatne galerie zabezpieczone kodem, w których klienci mogą selekcjonować zdjęcia do retuszu (system "serduszkowania" z synchronizacją w czasie rzeczywistym).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Advanced Admin Dashboard: Pełne zarządzanie rezerwacjami, sesjami i wgrywaniem zdjęć.
 
-## React Compiler
+Smart Image Compression: Autorski algorytm kompresji po stronie klienta (Canvas API), który optymalizuje pliki przed wysyłką do bazy, oszczędzając transfer i miejsce.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Real-time Database: Pełna integracja z Supabase (PostgreSQL) zapewniająca błyskawiczną aktualizację statusów.
 
-## Expanding the ESLint configuration
+Micro-interactions: Płynne animacje napędzane przez Framer Motion oraz customowy kursor adaptacyjny.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠 Tech Stack
+Frontend: React.js, Tailwind CSS, Framer Motion
+
+Backend/Database: Supabase (Auth, Storage, Database)
+
+Icons: Lucide React
+
+State Management: React Hooks (Context API)
